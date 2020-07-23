@@ -26,3 +26,14 @@
 | NVARCHAR |  TEXT的特殊形式，用来支持多字节或Unicode字符 |
 | TEXT(也称为LONG，MEMO或VARCHAR)| 变长文本|
 
+当数值不是数值时，也就是存储的时邮政编码等时，这要用串数据类型列<br> 
+# D.2数值数据类型
+ 
+| 数据类型   |      说明      |  
+|----------|------:|
+| CHAR | 1~225个字符的定长串|
+| NCHAR | CHAR的特殊形式，用来支持多字节或Unicode字符 |
+| NVARCHAR |  TEXT的特殊形式，用来支持多字节或Unicode字符 |
+| TEXT(也称为LONG，MEMO或VARCHAR)| 变长文本|
+
+😄 😢  
